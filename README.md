@@ -1,3 +1,5 @@
+THIS REPO IS OBSOLETE 2026-02-13 replaced by i2p.website repo
+
 # Introduction
 
 This web-server for running the i2p-website is a collection of scripts (aka **The Python Scripts**) and content-files to:
